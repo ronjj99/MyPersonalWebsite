@@ -60,3 +60,13 @@ Aspiring IT Professional | MAWD Student | Future Developer
 ---
 
 Thank you for visiting my repository!
+
+---
+
+## UPDATES
+version:1.0.0
+-bug fixes
+
+version:1.0.1
+-better UI and smooth animation
+-better interactions (click my picture)
